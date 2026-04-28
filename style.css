@@ -1,0 +1,16 @@
+body{
+    background-color: #ffffe3;
+}
+
+.botao{
+    border-radius: 20px;
+}
+
+#title{
+    color: #ffffe3;
+    text-decoration: underline;
+}
+#subtitulo{
+    color: #ffffe3;
+    text-decoration: underline;
+}
